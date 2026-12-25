@@ -1,2 +1,3 @@
-# pol
-Website deployed via GitHub Pages
+# Pol
+
+Hosted on GitHub Pages.
